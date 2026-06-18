@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ecommerce API Home</title>
+    <link rel="stylesheet" href="css/home.css">
+</head>
+<body onload="loadProducts()">
+
+<header class="navbar">
+    <div class="logo">Ecommerce API</div>
+
+    <input
+    type="text"
+    id="searchBox"
+    class="search-box"
+    placeholder="Search products...">
+
+<button class="searchButton" onclick="searchProducts()">
+    Search
+</button>
+
+
+    <div class="nav-links">
+        <span><h3>Hello,</h3> <span id="user"></span></span>
+        <button onclick="window.location.href='order.html'">View Orders</button>
+        <button onclick="window.location.href='cart.html'">Cart</button>
+        <button onclick="logout()">Logout</button>
+    </div>
+</header>
+<div class="categories">
+    <button onclick="loadProducts()">All</button>
+    <button onclick="filterCategory('Electronics')">Electronics</button>
+    <button onclick="filterCategory('Mobiles')">Mobiles</button>
+    <button onclick="filterCategory('Laptops')">Laptops</button>
+    <button onclick="filterCategory('Fashion')">Fashion</button>
+</div>
+
+<div id="products" class="products-grid"></div>
+
+<script src="js/home.js?v=2"></script>
+
+</body>
+</html>
